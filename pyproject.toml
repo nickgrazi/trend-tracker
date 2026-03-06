@@ -1,5 +1,5 @@
 [project]
-name = "{package_name}"
+name = "trend_tracker"
 version = "0.1.0"
 description = "Add your description here"
 readme = "docs/README.md"
